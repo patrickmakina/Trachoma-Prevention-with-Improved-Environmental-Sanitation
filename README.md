@@ -14,4 +14,4 @@ The findings highlight that effective trachoma control should prioritise environ
 
 #### Methods used: `Mathematical Modelling`, `Ordinary Differential Equations (ODEs)`, `Stability Analysis`, `Sensitivity Analysis`, `Numerical Simulation (MATLAB)`
 
-#### Tools used: `MATLAB`, `Mathematical Analysis`, `Scientific Computing`
+#### Tools used: `MATLAB`, `Maple`.
